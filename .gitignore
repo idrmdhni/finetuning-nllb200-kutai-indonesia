@@ -1,0 +1,25 @@
+# Korpus mentah dan berkas keluaran baris-penuh (sesuai pedoman skripsi UMKT: data tidak diunggah)
+dataset.csv
+data_setelah_*.csv
+data_yang_dicleaning.csv
+hasil_pemeriksaan_kualitas_data.csv
+labse_analisis_*.csv
+baseline_translation_results.csv
+translation_results.csv
+comparison_translation_results.csv
+hasil_terjemahan_per_kalimat.csv
+kandidat_analisis_kesalahan_per_fold.csv
+
+# Direktori bobot model dan checkpoint pelatihan
+fold_*/
+checkpoints_*/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# Berkas sementara dan cache sistem
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+Thumbs.db

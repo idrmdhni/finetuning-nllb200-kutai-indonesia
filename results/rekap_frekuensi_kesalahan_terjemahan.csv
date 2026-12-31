@@ -1,0 +1,5 @@
+﻿Aspek Kesalahan,Jumlah Sebelum Fine-Tuning,Persentase Sebelum (%),Jumlah Sesudah Fine-Tuning,Persentase Sesudah (%),Selisih Perubahan,Keterangan Perubahan
+Leksikal,13,86.67,7,46.67,-6,Berkurang 6 kalimat (46.2%)
+Sintaksis,4,26.67,2,13.33,-2,Berkurang 2 kalimat (50.0%)
+Semantik,9,60.0,4,26.67,-5,Berkurang 5 kalimat (55.6%)
+Total Kemunculan Kesalahan,26,-,13,-,-13,Berkurang 13 kemunculan (50.0%)
